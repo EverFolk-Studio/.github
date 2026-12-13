@@ -3,6 +3,7 @@
   <br /><br />
   <p>
     <a href="https://everfolkstudio.es">Website</a> ·
+    <a href="https://everfolk-studio.github.io">GitHub Pages</a> ·
     <a href="https://everfolkstudio.es/sideload/apps.json">SideStore Source</a> ·
     <a href="mailto:contact@everfolkstudio.es">contact@everfolkstudio.es</a>
   </p>
