@@ -34,5 +34,5 @@
 
 ### Contact & Legal
 - **General & Support:** [`contact@everfolkstudio.es`](mailto:contact@everfolkstudio.es)
-- **DMCA / Copyright:** [`contact@everfolkstudio.es`](mailto:contact@everfolkstudio.es)
+- **DMCA / Copyright:** [`copyright@everfolkstudio.es`](mailto:copyright@everfolkstudio.es)
 - **Jurisdiction:** Spain
