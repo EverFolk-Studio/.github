@@ -19,16 +19,16 @@
 
 ### Featured Apps
 
-| App | Bundle ID | Description |
-|---|---|---|
-| **ReelMind** | `es.everfolkstudio.ReelMind` | AI-powered personal vault for videos, links, and prompts. |
-| **Paladar** | `es.everfolkstudio.paladares` | Personal restaurant & dish journal with MapKit and iCloud sync. |
-| **Bitácora de Viajes** | `es.everfolkstudio.bitacora` | Travel logbook, passport stamps, and trip memories. |
-| **Barrio Fantasía** | `es.everfolkstudio.barriodefantasia` | Amateur football league manager, 2D tactics board, and Fantasy. |
-| **CasaGastos** | `es.everfolkstudio.casagastos` | Local-first household expenses, fixed bills, and loans tracker. |
-| **Garantía Plus** | `es.everfolkstudio.garantiaplus` | Local warranty & receipt manager powered by SwiftData. |
-| **TubePlus** | `es.everfolkstudio.tubeplus` | Clean distraction-free video playlists & player. |
-| **Estadio TV** | `es.everfolkstudio.estadiotv` | Native sports & live streams player with Live Activities. |
+| Icon | App | Bundle ID | Description |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/reelmind.png" width="40" height="40" alt="ReelMind" /> | [**ReelMind**](https://github.com/EverFolk-Studio/reelmind-ios) | `es.everfolkstudio.ReelMind` | AI-powered personal vault for videos, links, and prompts. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/paladar.png" width="40" height="40" alt="Paladar" /> | [**Paladar**](https://github.com/EverFolk-Studio/paladar-ios) | `es.everfolkstudio.paladares` | Personal restaurant & dish journal with MapKit and iCloud sync. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/bitacoraviajes.png" width="40" height="40" alt="Bitácora de Viajes" /> | [**Bitácora de Viajes**](https://github.com/EverFolk-Studio/bitacora-viajes-ios) | `es.everfolkstudio.bitacora` | Travel logbook, passport stamps, and trip memories. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/barriofantasia.png" width="40" height="40" alt="Barrio Fantasía" /> | [**Barrio Fantasía**](https://github.com/EverFolk-Studio/barrio-fantasia-ios) | `es.everfolkstudio.barriodefantasia` | Amateur football league manager, 2D tactics board, and Fantasy. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/casagastos.png" width="40" height="40" alt="CasaGastos" /> | [**CasaGastos**](https://github.com/EverFolk-Studio/casa-gastos) | `es.everfolkstudio.casagastos` | Local-first household expenses, fixed bills, and loans tracker. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/garantia-plus.png" width="40" height="40" alt="Garantía Plus" /> | [**Garantía Plus**](https://github.com/EverFolk-Studio/garantia-plus) | `es.everfolkstudio.garantiaplus` | Local warranty & receipt manager powered by SwiftData. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/tubeplus.png" width="40" height="40" alt="TubePlus" /> | [**TubePlus**](https://github.com/EverFolk-Studio/tubeplus-ios) | `es.everfolkstudio.tubeplus` | Clean distraction-free video playlists & player. |
+| <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/icons/estadio-tv.png" width="40" height="40" alt="Estadio TV" /> | [**Estadio TV**](https://github.com/EverFolk-Studio/estadio-tv) | `es.everfolkstudio.estadiotv` | Native sports & live streams player with Live Activities. |
 
 ---
 
