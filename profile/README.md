@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.png" alt="EverFolk Studio" width="120" style="border-radius: 24px;" />
+  <img src="https://raw.githubusercontent.com/EverFolk-Studio/.github/main/profile/logo.png" alt="EverFolk Studio" width="120" style="border-radius: 24px;" />
   <h1>EverFolk Studio</h1>
   <p><strong>Independent iOS & Software Studio — Privacy-First Native Apps in Swift 6 & SwiftUI</strong></p>
   <p>
